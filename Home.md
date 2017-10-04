@@ -347,14 +347,16 @@ new Promise(function(resolve, reject) {
 })
 .then(function(e) { console.log('done', e); })
 .catch(function(e) { console.log('catch: ', e); });
- `
+
 // From the console:
 // 'catch: Done!'
+```
 What you provide to the reject method is up to you. A frequent pattern is sending an Error to the catch:
  
+```
 reject(Error('Data could not be found'));
 Promise.all
-
+```
 Think about JavaScript loaders:  there are times when you trigger multiple async interactions but only want to respond when all of them are completed -- that's where Promise.all comes in.  The Promise.all method takes an array of promises and fires one callback once they are all resolved:
 ```
 Promise.all([promise1, promise2]).then(function(results) {
