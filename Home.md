@@ -222,6 +222,7 @@ Basic Promise Usage
 
 The new Promise() constructor should only be used for legacy async tasks, like usage of setTimeout or XMLHttpRequest. A new Promise is created with the new keyword and the promise provides resolve and reject functions to the provided ```
 callback:
+```
 var p = new Promise(function(resolve, reject) {
      
     // Do an async task async task and then...
@@ -241,6 +242,7 @@ p.then(function() {
 })
 ```
 It's up to the developer to manually call resolve or reject within the body of the callback based on the result of their given task. A realistic example would be converting XMLHttpRequest to a promise-based task:
+
 ```
 function get(url) {
   // Return a new promise.
