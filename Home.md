@@ -1,6 +1,5 @@
 # TechTeam - Training - Node JS?How to control async in Node JS
-_A_
-What are callbacks?
+### What are callbacks?
 
 Callbacks are just the name of a convention for using JavaScript functions. There isn't a special thing called a 'callback' in the JavaScript language, it's just a convention. Instead of immediately returning some result like most functions, functions that use callbacks take some time to produce a result. The word 'asynchronous', aka 'async' just means 'takes some time' or 'happens in the future, not right now'. Usually callbacks are only used when doing I/O, e.g. downloading things, reading files, talking to databases, etc.
 When you call a normal function you can use its return value:
@@ -102,7 +101,7 @@ How do I fix callback hell?
 
 Callback hell is caused by poor coding practices. Luckily writing better code isn't that hard!
 You only need to follow three rules:
-*  1. Keep your code shallow
+1. Keep your code shallow
 
 Here is some messy browser JavaScript that uses browser-request to make an AJAX request to a server:
 ```
@@ -161,7 +160,7 @@ function postResponse (err, response, body) {
 }
 ```
 Note that the function declarations here are defined at the bottom of the file. This is thanks to function hoisting.
-* 2. Modularize
+2. Modularize
 
 This is the most important part: Anyone is capable of creating modules (aka libraries). To quote Isaac Schlueter (of the node.js project): "Write small modules that each do one thing, and assemble them into other modules that do a bigger thing. You can't get into callback hell if you don't go there."
 Let's take out the boilerplate code from above and turn it into a module by splitting it up into a couple of files. I'll show a module pattern that works for either browser code or server code (or code that works in both):
@@ -191,7 +190,7 @@ document.querySelector('form').onsubmit = formUploader.submit
 Now our application is only two lines of code and has the following benefits:
 easier for new developers to understand -- they won't get bogged down by having to read through all of the formuploader functions
 formuploader can get used in other places without duplicating code and can easily be shared on github or npm
-* 3. Handle every single error
+3. Handle every single error
 
 There are different types of errors: syntax errors caused by the programmer (usually caught when you try to first run the program), runtime errors caused by the programmer (the code ran but had a bug that caused something to mess up), platform errors caused by things like invalid file permissions, hard drive failure, no network connection etc. This section is only meant to address this last class of errors.
 The first two rules are primarily about making your code readable, but this one is about making your code stable. When dealing with callbacks you are by definition dealing with tasks that get dispatched, go off and do something in the background, and then complete successfully or abort due to failure. Any experienced developer will tell you that you can never know when these errors happen, so you have to plan on them always happening.
