@@ -1,1 +1,7 @@
-[a](https://github.com/vanmanh/nodejs-homework/wiki/_new)
+
+```sequence
+Andrew->China: Says Hello
+Note right of China: China thinks\nabout it
+China-->Andrew: How are you?
+Andrew->>China: I am good thanks!
+```
