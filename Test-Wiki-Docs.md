@@ -460,8 +460,10 @@ Example - Embedded video
 HTML
 
 Copy
+
 <video src="path of the video file" width=400 controls>
 </video>
+
 **For example: **
 
 HTML
@@ -484,6 +486,7 @@ Example - Rich text format
 HTML
 
 Copy
+
 <p>This text needs to <del>strikethrough</del> <ins>since it is redundant</ins>!</p>
 <p><tt>This text is teletype text.</tt></p>
 <font color="blue">Colored text</font>
@@ -493,6 +496,7 @@ Copy
 <p>The project status is <span style="color:green;font-weight:bold">GREEN</span> even though the bug count / developer may be in <span style="color:red;font-weight:bold">red.</span> - Capability of span
 <p><small>Disclaimer: Wiki also supports showing small text</small></p>
 <p><big>Bigger text</big></p> 
+
 Result:
 
 This text needs to strikethrough since it is redundant!
@@ -550,6 +554,7 @@ Example: Sums and Integrals
 KaTeX
 
 Copy
+
 $$
 \sum_{i=1}^{10} t_i
 $$
@@ -557,7 +562,8 @@ $$
 
 $$
 \int_0^\infty \mathrm{e}^{-x}\,\mathrm{d}x
-$$     
+$$
+     
 Result:
 
 Greek letters
