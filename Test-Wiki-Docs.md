@@ -1,1 +1,1 @@
-![aaaaa](nodejs-homework/demo2.png)
+![aaaaa](/nodejs-homework/demo2.png)
