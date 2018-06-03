@@ -1,1 +1,1 @@
-![My Diagram Image](demo2.png)
+![My Diagram Image](https://github.com/vanmanh/nodejs-homework/blob/master/demo2.png)
